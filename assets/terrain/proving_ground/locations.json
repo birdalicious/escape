@@ -1,0 +1,1 @@
+[{"id": "town_0", "kind": "town", "name": "Provingham", "x": -240, "y": 14, "z": 170, "yaw": 0, "radius": 120, "size": "hamlet", "slots": {}}, {"id": "airfield_0", "kind": "airfield", "name": "Provingham Strip", "x": 0, "y": 14, "z": -250, "yaw": 0, "radius": 520, "size": "large", "slots": {"runway": [[-480, 14, -250], [480, 14, -250]]}}]

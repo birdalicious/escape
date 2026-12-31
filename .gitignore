@@ -1,0 +1,15 @@
+# Godot rebuilds this by itself
+.godot/
+/android/
+# Python
+__pycache__/
+*.nbi
+*.nbc
+# finished games and logs
+/builds/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+# Claude Code: personal settings
+.claude/settings.local.json

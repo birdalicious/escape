@@ -1,0 +1,176 @@
+{
+ "name": "gloopnarus",
+ "title": "Gloopnarus",
+ "size": 15360.0,
+ "height_res": 4096,
+ "height_min": -40.5,
+ "height_max": 541.5,
+ "ground_res": 2048,
+ "roads_res": 4096,
+ "tree_cell": 128.0,
+ "species": [
+  "tree_spruce_a",
+  "tree_spruce_b",
+  "tree_pine",
+  "tree_oak",
+  "tree_beech",
+  "tree_birch",
+  "tree_poplar",
+  "tree_apple",
+  "tree_dead",
+  "bush_a",
+  "bush_b",
+  "bush_c",
+  "reeds"
+ ],
+ "spawn": [
+  -1347.49,
+  774.5
+ ],
+ "lakes": [
+  {
+   "name": "Lake Slurpa",
+   "x": -4050.0,
+   "z": -1530.0,
+   "y": 86.88,
+   "r": 252.6
+  },
+  {
+   "name": "Lake Glug",
+   "x": 330.0,
+   "z": -330.0,
+   "y": 119.59,
+   "r": 197.7
+  },
+  {
+   "name": "Lake Splosha",
+   "x": 2730.0,
+   "z": 1770.0,
+   "y": 48.57,
+   "r": 283.3
+  }
+ ],
+ "hills": [
+  {
+   "name": "Mount Wibblitsa",
+   "x": 1477.5,
+   "y": 391.575,
+   "z": -1687.5
+  },
+  {
+   "name": "Jigglehorn",
+   "x": 4462.5,
+   "y": 308.394,
+   "z": 3232.5
+  },
+  {
+   "name": "Gora Squelch",
+   "x": 667.5,
+   "y": 347.988,
+   "z": 997.5
+  },
+  {
+   "name": "Blobtop",
+   "x": -2062.5,
+   "y": 539.981,
+   "z": -5602.5
+  },
+  {
+   "name": "Lumpnaya",
+   "x": 5227.5,
+   "y": 322.958,
+   "z": -2152.5
+  },
+  {
+   "name": "Mount Flubber",
+   "x": 1267.5,
+   "y": 346.226,
+   "z": 4012.5
+  },
+  {
+   "name": "Gora Gloop",
+   "x": -6465.0,
+   "y": 431.18,
+   "z": -1695.0
+  },
+  {
+   "name": "Mount Pudding",
+   "x": 1455.0,
+   "y": 441.81,
+   "z": -6105.0
+  },
+  {
+   "name": "Big Belly Hill",
+   "x": 2655.0,
+   "y": 420.29,
+   "z": -5535.0
+  },
+  {
+   "name": "Gora Snooz",
+   "x": -4515.0,
+   "y": 460.52,
+   "z": -7245.0
+  },
+  {
+   "name": "Wartovka",
+   "x": 4785.0,
+   "y": 277.3,
+   "z": 4335.0
+  },
+  {
+   "name": "Mount Bogey",
+   "x": -7335.0,
+   "y": 518.06,
+   "z": -5265.0
+  },
+  {
+   "name": "Custard Peak",
+   "x": -7365.0,
+   "y": 281.97,
+   "z": 3915.0
+  },
+  {
+   "name": "Gora Hrumf",
+   "x": 4935.0,
+   "y": 337.18,
+   "z": -6375.0
+  },
+  {
+   "name": "Lazy Shoulder",
+   "x": 3645.0,
+   "y": 382.8,
+   "z": -4395.0
+  },
+  {
+   "name": "Old Bald One",
+   "x": -3015.0,
+   "y": 369.58,
+   "z": 3765.0
+  },
+  {
+   "name": "Mount Dollop",
+   "x": -3825.0,
+   "y": 332.67,
+   "z": -2835.0
+  },
+  {
+   "name": "Gora Plump",
+   "x": -3975.0,
+   "y": 292.08,
+   "z": 1875.0
+  },
+  {
+   "name": "Burp Ridge",
+   "x": 4635.0,
+   "y": 224.71,
+   "z": 615.0
+  },
+  {
+   "name": "The Pimple",
+   "x": 285.0,
+   "y": 390.15,
+   "z": -2685.0
+  }
+ ],
+ "seed": 7411
+}
